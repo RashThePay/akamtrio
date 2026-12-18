@@ -1,0 +1,1 @@
+{"name":"akam-trio","private":true,"type":"module","scripts":{"dev":"astro dev","build":"astro build","preview":"astro preview","gallery":"node scripts/read.mjs","test":"node --test scripts/check.test.mjs"},"dependencies":{"astro":"^6.4.8","cross-spawn":"^7.1.2","photoswipe":"^5.4.4","swup":"^4.10.0"}}

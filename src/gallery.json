@@ -1,0 +1,188 @@
+[
+  {
+    "path": "gallery/albums/advent",
+    "title": "The Advent",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591446/hiuyjp4jsdqghlbaiga8.jpg",
+        "w": 3000,
+        "h": 3000
+      }
+    ]
+  },
+  {
+    "path": "gallery/albums/ayriliq",
+    "title": "Ayriliq",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591442/z3ztlb3viwkqwtayhd5c.png",
+        "w": 1672,
+        "h": 941
+      }
+    ]
+  },
+  {
+    "path": "gallery/albums/torgheh-2026-oct",
+    "title": "Torgheh · October 2026",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591423/iw7euw83bgjjeftzqv7o.jpg",
+        "w": 1280,
+        "h": 719
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591423/zjd76zkyjzcywbkuqqua.jpg",
+        "w": 1280,
+        "h": 719
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591424/j8ibwpswqn5ugwsmasr4.jpg",
+        "w": 719,
+        "h": 1280
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591421/rrbvku4yqyoohku6king.jpg",
+        "w": 719,
+        "h": 1280
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591422/z2o19fzorr1etff8wjtl.jpg",
+        "w": 719,
+        "h": 1280
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591422/lsfnnwtbxleyvrei3v6i.jpg",
+        "w": 1280,
+        "h": 719
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591423/xfefkyzumzqoseasunej.jpg",
+        "w": 1280,
+        "h": 719
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591422/ldcc7opznluqvuz9jhr5.jpg",
+        "w": 1280,
+        "h": 719
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591423/xthe0tfvamvfa2vvkatd.jpg",
+        "w": 719,
+        "h": 1280
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591429/xz92k9qko8bd1zncwqhh.jpg",
+        "w": 1280,
+        "h": 719
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591422/btkwoqgkmqnnliwwfpji.jpg",
+        "w": 719,
+        "h": 1280
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591423/zmspzvvsor9vropotwii.jpg",
+        "w": 719,
+        "h": 1280
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591422/tat1oxo2xpyw6tztkaml.jpg",
+        "w": 719,
+        "h": 1280
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591423/hyhgc2qzy0nuccpg6otu.jpg",
+        "w": 719,
+        "h": 1280
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591424/qcb8brbflvajrfcvaeaz.jpg",
+        "w": 719,
+        "h": 1280
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591422/k2derdn6cnl5yxtirv2h.jpg",
+        "w": 719,
+        "h": 1280
+      }
+    ]
+  },
+  {
+    "path": "gallery/arian",
+    "title": "Arian Fallah",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591456/tq2cvgzd3mfjcua8iy4i.jpg",
+        "w": 4672,
+        "h": 7008
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591446/nxfr0tevcbjx2caj3pso.png",
+        "w": 991,
+        "h": 1587
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591449/ezzfa8rprlyd9tbqzzbi.png",
+        "w": 2560,
+        "h": 1522
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591440/bmhsm1lqihwzk2zzuirm.png",
+        "w": 1077,
+        "h": 1618
+      }
+    ]
+  },
+  {
+    "path": "gallery/arman",
+    "title": "Arman Fallah",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591439/yioylh1ehpnztzff2hhc.png",
+        "w": 1254,
+        "h": 1254
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591436/azttmkszbfe0qcwhfzcb.jpg",
+        "w": 4672,
+        "h": 7008
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591445/gytvaorlyhuklerxvxkj.png",
+        "w": 1280,
+        "h": 878
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591426/dtikukrhesafg8djowwq.jpg",
+        "w": 1280,
+        "h": 866
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591423/ynezvoquikv0oa2ac1jo.jpg",
+        "w": 805,
+        "h": 1280
+      }
+    ]
+  },
+  {
+    "path": "gallery/armin",
+    "title": "Armin Fallah",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591441/gzmtdwzbynmnuhqsioqn.png",
+        "w": 1250,
+        "h": 1250
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591437/s4ojiq063sydwxyuhgf8.jpg",
+        "w": 4672,
+        "h": 7008
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591439/glrdsuhpaqqmvigff1zs.png",
+        "w": 751,
+        "h": 1280
+      }
+    ]
+  }
+]

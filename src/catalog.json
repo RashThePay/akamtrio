@@ -1,0 +1,11 @@
+{
+ "ayriliq":"522LQju3bDckIyOkr6SkB7",
+ "concert":"reel/Dd6r3Y9MOw0",
+ "players":[
+  {"id":"armin","number":"I","track":"7jHMJS8EBQspDv3hIIwfWP","time":"2:20","detail":"kamancheh","posts":["reel/DcOtUDLI7H7"]},
+  {"id":"arian","number":"II","track":"4c5olHnXxw6yvZTb3WGudn","time":"1:59","detail":"santur","posts":["reel/DcRNXWITo4H","p/Ddbp1XbSG1i"]},
+  {"id":"arman","number":"III","track":"2fxSz8yeImwCS1EEXZoYvm","time":"2:13","detail":"oud","posts":["reel/DcTwaWSoXvZ","reel/DdemBA6s8pj"]}
+ ],
+ "navigation":[["#trio","Ensemble","گروه"],["music/","Music","موسیقی"],["events/","Performances","اجراها"],["gallery/","Gallery","گالری"],["tale/","The Story","داستان آکام"],["booking/","Contact & Booking","تماس و رزرو"]],
+ "events":[]
+}
