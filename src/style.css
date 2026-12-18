@@ -1,8 +1,8 @@
-@font-face{font-family:Book;src:url(/1.ttf);font-display:swap}
-@font-face{font-family:Book;src:url(/0.ttf);font-style:italic;font-display:swap}
-@font-face{font-family:Body;src:url(/3.ttf);font-display:swap}
-@font-face{font-family:Lateef;src:url(/2.ttf);font-display:swap}
-@font-face{font-family:Parastoo;src:url(/4.ttf);font-display:swap}
+@font-face{font-family:Book;src:url(/1.woff2);font-display:block}
+@font-face{font-family:Book;src:url(/0.woff2);font-style:italic;font-display:block}
+@font-face{font-family:Body;src:url(/3.woff2);font-display:block}
+@font-face{font-family:Lateef;src:url(/2.woff2);font-display:swap}
+@font-face{font-family:Parastoo;src:url(/4.woff2);font-display:swap}
 *{box-sizing:border-box}
 :root{--paper:#faf9f6;--ink:#252528;--gold:#d9c39a;--muted:#68686d;--gap:5vw;--book:Book,Georgia,serif;--body:Body,sans-serif}
 :root[lang=fa]{--book:Lateef,serif;--body:Parastoo,serif}

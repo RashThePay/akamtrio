@@ -28,8 +28,15 @@ const bio=story[2].split('\n\n');
 <title>{home?'Akam Trio — '+hero[1]:title+' — Akam Trio'}</title>
 <meta name="description" content={hero[2]}/>
 <link rel="icon" href="/logo-new.png"/>
-<link rel="preload" as="font" type="font/ttf" href={fa?'/2.ttf':'/1.ttf'} crossorigin/>
-</head>
+{(fa ? [2, 4] : [1, 0, 3]).map(id => (
+  <link
+    rel="preload"
+    href={`/${id}.woff2`}
+    as="font"
+    type="font/woff2"
+    crossorigin="anonymous"
+  />
+))}</head>
 <body>
 <div id="swup" data-lang={lang} class:list={['transition-page',{home}]}>
 <header><a class="brand" href={base}><img src="/logo-new.png" alt=""/>{t('Akam Trio','تریو آکام')}</a>
@@ -38,7 +45,9 @@ const bio=story[2].split('\n\n');
 <button id="toggle" aria-controls="links" aria-expanded="false" aria-label={t('Menu','فهرست')}><i></i><i></i></button></header>
 <main>
 {home&&<section class="cover">
-<img fetchpriority="high" src="/banner-1400.webp" alt={t('Arman, Arian and Armin with the oud, santour and kamancheh','آرمان، آرین و آرمین با عود، سنتور و کمانچه')}/>
+<img   width="1400"
+  height="788"
+  fetchpriority="high" src="/banner-1400.webp" alt={t('Arman, Arian and Armin with the oud, santour and kamancheh','آرمان، آرین و آرمین با عود، سنتور و کمانچه')}/>
 <h1>{hero[1].split(/[,،]/)[0]}{hero[1].match(/[,،]/)?.[0]} <em>{hero[1].split(/[,،]/).slice(1).join(t(',', '،')).trim()}</em></h1>
 <div class="base"><button data-track={catalog.ayriliq}><span class="disc">▶&#xFE0E;</span>{listen} &nbsp; / &nbsp; {ayr}</button><a href={base+'booking/'}>{hero[3]} &nbsp; {fa?  "↖":"↗" }&#xFE0E;</a></div>
 </section>}
