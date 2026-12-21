@@ -1,6 +1,7 @@
 [
   {
     "path": "gallery/albums/advent",
+    "slug": "albums/advent",
     "title": "The Advent",
     "photos": [
       {
@@ -12,6 +13,7 @@
   },
   {
     "path": "gallery/albums/ayriliq",
+    "slug": "albums/ayriliq",
     "title": "Ayriliq",
     "photos": [
       {
@@ -22,7 +24,20 @@
     ]
   },
   {
+    "path": "gallery/albums/gilgamesh",
+    "slug": "albums/gilgamesh",
+    "title": "Gilgamesh",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797866679/gallery/albums/gilgamesh/image_2026-11-17_07-46-38.png",
+        "w": 1024,
+        "h": 1024
+      }
+    ]
+  },
+  {
     "path": "gallery/albums/torgheh-2026-oct",
+    "slug": "albums/torgheh-2026-oct",
     "title": "Torgheh · October 2026",
     "photos": [
       {
@@ -109,17 +124,18 @@
   },
   {
     "path": "gallery/arian",
+    "slug": "arian",
     "title": "Arian Fallah",
     "photos": [
-      {
-        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591456/tq2cvgzd3mfjcua8iy4i.jpg",
-        "w": 4672,
-        "h": 7008
-      },
       {
         "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591446/nxfr0tevcbjx2caj3pso.png",
         "w": 991,
         "h": 1587
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591456/tq2cvgzd3mfjcua8iy4i.jpg",
+        "w": 4672,
+        "h": 7008
       },
       {
         "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591449/ezzfa8rprlyd9tbqzzbi.png",
@@ -135,17 +151,18 @@
   },
   {
     "path": "gallery/arman",
+    "slug": "arman",
     "title": "Arman Fallah",
     "photos": [
-      {
-        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591439/yioylh1ehpnztzff2hhc.png",
-        "w": 1254,
-        "h": 1254
-      },
       {
         "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591436/azttmkszbfe0qcwhfzcb.jpg",
         "w": 4672,
         "h": 7008
+      },
+      {
+        "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591439/yioylh1ehpnztzff2hhc.png",
+        "w": 1254,
+        "h": 1254
       },
       {
         "src": "https://res.cloudinary.com/x9zyey5z/image/upload/v1797591445/gytvaorlyhuklerxvxkj.png",
@@ -166,6 +183,7 @@
   },
   {
     "path": "gallery/armin",
+    "slug": "armin",
     "title": "Armin Fallah",
     "photos": [
       {

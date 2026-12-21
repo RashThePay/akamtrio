@@ -1,4 +1,4 @@
-const names = {'':'Gallery','albums/advent':'The Advent','albums/ayriliq':'Ayriliq','albums/torgheh-2026-oct':'Torgheh · October 2026',arian:'Arian Fallah',arman:'Arman Fallah',armin:'Armin Fallah'};
+const names = {'':'Gallery','albums/advent':'The Advent','albums/ayriliq':'Ayriliq','albums/gilgamesh':'Gilgamesh','albums/torgheh-2026-oct':'Torgheh · October 2026',arian:'Arian Fallah',arman:'Arman Fallah',armin:'Armin Fallah'};
 export function imageUrl(src,width) {
   const url=new URL(src);
   if(url.protocol!=='https:'||!url.pathname.includes('/image/upload/')) throw Error('Invalid delivery URL');

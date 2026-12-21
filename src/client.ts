@@ -61,7 +61,7 @@ async function init(){
  const filters=document.createElement('div');filters.className='filters';
  if(!person&&preview!=='yes')root.append(filters);
  root.append(grid);
- const names={'gallery':'گالری','gallery/albums/advent':'The Advent','gallery/albums/ayriliq':'آیریلیق','gallery/albums/torgheh-2026-oct':'طرقه · اکتبر ۲۰۲۶'};
+ const names={'gallery':'گالری','gallery/albums/advent':'The Advent','gallery/albums/ayriliq':'آیریلیق','gallery/albums/gilgamesh':'گیلگمش','gallery/albums/torgheh-2026-oct':'طرقه · اکتبر ۲۰۲۶'};
  for(const id of ['arian','armin','arman'])names['gallery/'+id]=copy[id]['profile-hero'].fa[1];
  const photos=groups.flatMap(g=>g.photos.map((p,i)=>({...p,path:g.path,alt:(fa?names[g.path]||g.title:g.title)+' — '+(i+1)})));
  function show(path=''){

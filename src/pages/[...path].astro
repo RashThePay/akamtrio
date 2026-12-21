@@ -14,7 +14,7 @@ const t=(en,per)=>fa?per:en;
 const profile=id=>copy[id]['profile-hero'][lang];
 const {players,navigation:nav}=catalog;
 const member=players.find(m=>m.id===page);
-const hero=copy.home.hero[lang],story=copy.tale.sec[lang],music=copy.music['ayriliq-story'][lang],booking=copy.booking['booking-hero'],b=booking[lang],links=booking.links,events=copy.events.coming[lang];
+const hero=copy.home.hero[lang],story=copy.tale.sec[lang],music=copy.music['ayriliq-story'][lang],nipart=copy.music['nipart-story'][lang],booking=copy.booking['booking-hero'],b=booking[lang],links=booking.links,events=copy.events.coming[lang];
 const title=member?profile(page)[1]:nav.find(row=>row[0]===page+'/')?.[fa?2:1]||'The Advent';
 const ayr=t('Ayriliq','آیریلیق'),advent='The Advent',listen=t('Listen','بشنوید');
 const posts=member?.posts||[catalog.concert];
@@ -57,6 +57,12 @@ const bio=story[2].split('\n\n');
 <div><h2>{ayr}</h2><p class="quote">{music[2]}</p><button class="action" data-track={catalog.ayriliq}>▶&#xFE0E; &nbsp; {t('Listen on Spotify','شنیدن در اسپاتیفای')}</button>
 {home&&<a class="action" href={base+'music/'}>{music[1]} {fa?  "↖":"↗" }&#xFE0E;</a>}</div></div>
 {!home&&<article><h3>{music[1]}</h3>{music.slice(3).map(p=><p>{p}</p>)}</article>}
+</section>}
+{page==='music'&&<section id="nipart" class="block release">
+<div class="label">{nipart[0]} <span>NIPART</span></div>
+<div class="split"><img loading="lazy" src="https://res.cloudinary.com/x9zyey5z/image/upload/v1797866679/gallery/albums/gilgamesh/image_2026-11-17_07-46-38.png" alt="NIPART — Gilgamesh and Enkidu"/>
+<div><h2>{nipart[1]}</h2><p class="quote">{nipart[2]}</p></div></div>
+<article>{nipart.slice(3).map(p=><p>{p}</p>)}</article>
 </section>}
 {(home||page==='music'||page==='coming-next')&&<section class="block band" id="trio">
 <div class="label">{nav[0][fa?2:1]} <span dir="ltr">I &nbsp; — &nbsp; III</span></div>
