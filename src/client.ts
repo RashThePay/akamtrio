@@ -37,6 +37,19 @@ document.addEventListener('click',e=>{
   el.replaceWith(embed);
  }
 });
+function observeEntrances(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const targets=document.querySelectorAll<HTMLElement>('.label,.split .art,.portrait-card,.photos a,.live .art,.story-image');
+ const observer=new IntersectionObserver(entries=>{
+  for(const entry of entries){
+   if(entry.isIntersecting){
+    entry.target.classList.add('in-view');
+    observer.unobserve(entry.target);
+   }
+  }
+ },{threshold:.12});
+ targets.forEach(target=>observer.observe(target));
+}
 async function init(){
  const lang=document.getElementById('swup')!.dataset.lang!;
  const fa=lang==='fa';
@@ -93,4 +106,5 @@ async function init(){
 }
 swup.hooks.before('content:replace',()=>viewer?.destroy());
 swup.hooks.on('page:view',()=>{init()});
+swup.hooks.on('page:view',()=>observeEntrances());
 init();

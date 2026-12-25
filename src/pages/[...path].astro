@@ -48,12 +48,15 @@ const bio=story[2].split('\n\n');
 <img   width="1400"
   height="788"
   fetchpriority="high" src="/banner-1400.webp" alt={t('Arman, Arian and Armin with the oud, santour and kamancheh','آرمان، آرین و آرمین با عود، سنتور و کمانچه')}/>
+<div class="cover-copy">
 <h1>{hero[1].split(/[,،]/)[0]}{hero[1].match(/[,،]/)?.[0]} <em>{hero[1].split(/[,،]/).slice(1).join(t(',', '،')).trim()}</em></h1>
-<div class="base"><button data-track={catalog.ayriliq}><span class="disc">▶&#xFE0E;</span>{listen} &nbsp; / &nbsp; {ayr}</button><a href={base+'booking/'}>{hero[3]} &nbsp; {fa?  "↖":"↗" }&#xFE0E;</a></div>
+<p>{hero[2]}</p>
+<div class="hero-actions"><button class="primary" data-track={catalog.ayriliq}>{t('Listen to Akam','شنیدن موسیقی آکام')}</button><a class="secondary" href={base+'booking/'}>{hero[3]} {fa?'↖':'↗'}&#xFE0E;</a></div>
+</div>
 </section>}
 {(home||page==='music')&&<section id="music" class="block release">
 <div class="label">{nav[1][fa?2:1]} <span>01 &nbsp; / &nbsp; 08:07</span></div>
-<p class="statement">{copy.home.statement[lang]}</p><div class="split"><button data-track={catalog.ayriliq} class="art"><img loading="lazy" src="/ayriliq.webp" alt={ayr}/></button>
+{copy.home.statement[lang]&&<p class="statement">{copy.home.statement[lang]}</p>}<div class="split"><button data-track={catalog.ayriliq} class="art"><img loading="lazy" src="/ayriliq.webp" alt={ayr}/></button>
 <div><h2>{ayr}</h2><p class="quote">{music[2]}</p><button class="action" data-track={catalog.ayriliq}>▶&#xFE0E; &nbsp; {t('Listen on Spotify','شنیدن در اسپاتیفای')}</button>
 {home&&<a class="action" href={base+'music/'}>{music[1]} {fa?  "↖":"↗" }&#xFE0E;</a>}</div></div>
 {!home&&<article><h3>{music[1]}</h3>{music.slice(3).map(p=><p>{p}</p>)}</article>}
@@ -66,11 +69,11 @@ const bio=story[2].split('\n\n');
 </section>}
 {(home||page==='music'||page==='coming-next')&&<section class="block band" id="trio">
 <div class="label">{nav[0][fa?2:1]} <span dir="ltr">I &nbsp; — &nbsp; III</span></div>
-<div class="intro"><h2>{advent}</h2><p>{copy['coming-next']['next-hero'][lang][2]}</p></div>
-<div class="portraits">{players.map(m=><div>
+<div class="intro"><h2>{t('Three musicians. One ensemble.','سه نوازنده. یک آنسامبل.')}</h2></div>
+<div class="portraits">{players.map((m,i)=><div class="portrait-card" style={`--card-delay:${i*120}ms`}>
 <button class="art" data-track={m.track} aria-label={listen+' '+profile(m.id)[2]}><img src={'/'+m.id+'.webp'} alt={profile(m.id)[1]} loading="lazy"/><span class="disc">▶&#xFE0E;</span></button>
-<div class="line"><button data-track={m.track}>{m.number} &nbsp; / &nbsp; {profile(m.id)[2]}</button><span>{m.time}</span></div>
-<a href={base+m.id+'/'}>{profile(m.id)[1]} {fa?  "↖":"↗" }&#xFE0E;</a></div>)}</div></section>}
+<a class="portrait-name" href={base+m.id+'/'}>{profile(m.id)[1]}</a>
+<span class="portrait-instrument">{profile(m.id)[2]}</span></div>)}</div></section>}
 {member&&<section class="block split profile"><img src={'/'+page+'.webp'} alt={profile(page)[1]}/><div><small>{profile(page)[0]} &nbsp; / &nbsp; {profile(page)[2]}</small><h2>{profile(page)[1]}</h2>
 <button data-track={member.track} class="action">▶&#xFE0E; &nbsp; {advent} {member.number} · {profile(page)[2]}</button>
 <h3>{profile(page)[3]}</h3>{profile(page).slice(4,-1).map(l=><p>{l}</p>)}
@@ -82,17 +85,20 @@ const bio=story[2].split('\n\n');
 <button class="art" data-post={'https://www.instagram.com/'+catalog.concert+'/embed/'} aria-label={copy.music['instagram-section'][lang][1]}><img loading="lazy" src="/trio-square.webp" alt={nav[2][fa?2:1]}/><span class="disc">▶&#xFE0E;</span></button></div></section>}
 {(member||page==='music')&&<section class="block films"><div class="label">{member?copy[page]['profile-film'][lang][1]:copy.music['instagram-section'][lang][1]}</div>
 {posts.map((post,i)=><div><button class="action" data-post={'https://www.instagram.com/'+post+'/embed/'}>▶&#xFE0E; &nbsp; {t('Load video','نمایش ویدئو')} {i+1}</button><a class="action" href={'https://www.instagram.com/'+post+'/'} target="_blank" rel="noopener">Instagram {fa?  "↖":"↗" }&#xFE0E;</a></div>)}</section>}
-{(home||gallery||member)&&<section class="block" id="photos"><div class="label">{nav[3][fa?2:1]}{home&&<a href={base+'gallery/'}>{t('All photographs','همهٔ عکس‌ها')} {fa?  "↖":"↗" }&#xFE0E;</a>}</div>
+{(home||gallery||member)&&<section class="block" id="photos"><div class="label">{nav[3][fa?2:1]}{home&&<a href={base+'gallery/'}>{t('Explore the Gallery','کاوش در گالری')} {fa?  "↖":"↗" }&#xFE0E;</a>}</div>
 <div id="gallery" data-person={member?.id} data-preview={home?'yes':'no'} aria-live="polite">…</div></section>}
 {(home||page==='tale')&&<section class="block story"><div class="label">{story[1]}</div>
-<article>{(home?bio.slice(0,1):bio).map(p=><p>{p}</p>)}{home&&<a class="action" href={base+'tale/'}>{t('Read the story','ادامهٔ داستان')} {fa?  "↖":"↗" }&#xFE0E;</a>}</article></section>}
+<div class="story-layout">{home&&<img class="story-image" src="/trio-square.webp" alt={t('Akam Trio','تریو آکام')} loading="lazy"/>}
+<article>{(home?bio.slice(0,1):bio).map(p=><p>{p}</p>)}{home&&<a class="action" href={base+'tale/'}>{t('Read the story','ادامهٔ داستان')} {fa?  "↖":"↗" }&#xFE0E;</a>}</article></div></section>}
+{home&&<section class="block booking-cta"><p>{t('Booking','رزرو اجرا')}</p><h2><a href={base+'booking/'}>{b[1]} {fa?'↖':'↗'}&#xFE0E;</a></h2></section>}
+{page==='booking'&&<section class="block booking-page"><h1>{b[1]}</h1><p>{b[2]}</p><div class="contacts"><div><small>{b[4]}</small><a href={links[1]}>{b[5]}</a></div><div><small>{b[6]}</small><a href={links[2]}><bdi dir="ltr">{b[8]}</bdi></a></div><div><small>{b[10]}</small><a href={links[4]}>{b[11]}</a><a href={links[5]}>{b[12]}</a></div></div></section>}
 </main>
 <footer class="block"><div class="label">{nav[5][fa?2:1]}<a href="#swup">↑&#xFE0E;</a></div>
-<h2><a href={links[0]}>{b[1]} {fa?  "↖":"↗" }&#xFE0E;</a></h2>
-{page==='booking'&&<p>{b[2]}</p>}
-<div class="contacts"><div><small>{b[4]}</small><a href={links[1]}>{b[5]}</a><a href={copy.home.contact.links.at(-1)}>{copy.home.contact[lang][11]} {fa?  "↖":"↗" }&#xFE0E;</a></div>
-<div><small>{b[6]}</small>{b[7]}<a href={links[2]}><bdi dir="ltr">{b[8]}</bdi></a><a href={links[3]}>{b[9]}</a></div>
-<div><small>{b[10]}</small><a href={links[4]}>{b[11]}</a><a href={links[5]}>{b[12]}</a></div></div></footer>
+<div class="footer-grid">
+<div class="footer-brand"><img src="/logo-new.png" alt=""/><p>{t('Akam Trio — oud, santur and kamancheh.','تریو آکام — عود، سنتور و کمانچه.')}</p></div>
+<nav class="footer-nav" aria-label={t('Footer','پایین صفحه')}>{nav.map(row=><a href={base+row[0]}>{row[fa?2:1]}</a>)}</nav>
+<div class="contacts"><div><small>{b[4]}</small><a href={links[1]}>{b[5]}</a></div><div><small>{b[6]}</small><a href={links[2]}><bdi dir="ltr">{b[8]}</bdi></a></div><div><small>{b[10]}</small><a href={links[4]}>{b[11]}</a><a href={links[5]}>{b[12]}</a></div></div>
+</div></footer>
 </div>
 <aside hidden dir="ltr"><iframe title="Akam Trio · Spotify" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe><div><a target="_blank" rel="noopener">Spotify {fa?  "↖":"↗" }&#xFE0E;</a><button id="hide" aria-label="Minimize">−</button><button id="stop" aria-label="Close Spotify">×</button></div></aside>
 <button id="resume" hidden>♫ &nbsp; Spotify</button>
