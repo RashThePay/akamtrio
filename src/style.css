@@ -41,7 +41,7 @@ header nav a:hover:after,a.action:hover:after{right:0}.lang{font-size:14px;margi
 article{max-width:720px;margin:48px auto 0}article p{font-size:17px;line-height:1.6;margin-bottom:24px}
 :root[lang=fa] article p{line-height:1.65;text-align:justify;text-justify:inter-word}:root[lang=fa] .story article p{line-height:1.65}
 .band{background:var(--color-bg)}.intro{margin-bottom:48px}.intro h2{text-align:center;margin-inline:auto}
-.portraits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.portrait-card{opacity:0}
+.portraits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.portrait-card{opacity:1}
 .portraits .art{overflow:hidden}.portraits img{aspect-ratio:4/5;object-fit:cover;object-position:center 25%;transition:transform var(--image) var(--ease)}
 .portraits .art:hover img{transform:scale(1.02)}.disc{position:absolute;left:16px;bottom:16px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--color-white);color:var(--color-ink)}
 .portrait-name{display:block;font-family:var(--heading);font-size:30px;margin-top:16px}.portrait-instrument{display:block;color:var(--color-muted);font-size:12px}

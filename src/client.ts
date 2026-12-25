@@ -108,3 +108,4 @@ swup.hooks.before('content:replace',()=>viewer?.destroy());
 swup.hooks.on('page:view',()=>{init()});
 swup.hooks.on('page:view',()=>observeEntrances());
 init();
+observeEntrances();
